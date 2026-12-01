@@ -72,7 +72,7 @@ We compute 3 style indices:
 We employ these measures to quantify the extent to which the AV performance correlates to certain styles of communication.
 To do so, we compute the Spearman correlation coefficient between the classification scores and the authors' index scores, employing the [SciPy library](https://scipy.org/). 
 
-### Code 
+# Code 
 The code is organized as follows int the `src` directory:
 
 - `general`: the directory contains: 
@@ -93,12 +93,12 @@ The code is organized as follows int the `src` directory:
 <a id="1">[1]</a>
 Corbara, S., Chulvi, B., Rosso, P., Moreo, A. (2022) 
 Investigating topic-agnostic features for authorship tasks in Spanish political speeches. 
-In: Proceedings of the 27th International Conference on Applications of Natural Language to Information Systems (NLDB 2022), Springer.
+In: Proceedings of the 27th International Conference on Applications of Natural Language to Information Systems (NLDB 2022), 13286, pp.394-402, Springer.
 
 <a id="2">[2]</a>
 Corbara, S., Chulvi, B., Rosso, P., Moreo, A. (2022) 
 Rythmic and psycolinguistic features for authorship tasks in the Spanish Parliament: Evaluation and analysis. 
-(submitted)
+In: International Conference of the Cross-Language Evaluation Forum for European Languages, pp.79-92, Springer.
 
 <a id="3">[3]</a>
 Pennebaker, J.W., Boyd, R.L., Jordan, K., Blackburn, K. (2015) 
