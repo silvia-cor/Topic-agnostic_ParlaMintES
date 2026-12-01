@@ -89,14 +89,14 @@ The code is organized as follows in the `src` directory:
 ## References
 <a id="1">[1]</a>
 Corbara, S., Chulvi, B., Rosso, P., Moreo, A. (2022) 
-Investigating topic-agnostic features for authorship tasks in Spanish political speeches. 
+[Investigating topic-agnostic features for authorship tasks in Spanish political speeches](https://doi.org/10.1007/978-3-031-08473-7_36). 
 In: Proceedings of the 27th International Conference on Applications of Natural Language to Information Systems (NLDB 2022), 13286, pp.394-402, Springer.
 
 <a id="2">[2]</a>
 Corbara, S., Chulvi, B., Rosso, P., Moreo, A. (2022) 
-Rhythmic and psycholinguistic features for authorship tasks in the Spanish Parliament: Evaluation and analysis. 
+[Rhythmic and psycholinguistic features for authorship tasks in the Spanish Parliament: Evaluation and analysis](https://doi.org/10.1007/978-3-031-13643-6_6). 
 In: International Conference of the Cross-Language Evaluation Forum for European Languages, pp.79-92, Springer.
 
 <a id="3">[3]</a>
 Pennebaker, J.W., Boyd, R.L., Jordan, K., Blackburn, K. (2015) 
-The development and psychometric properties of LIWC2015. Technical report.
+[The development and psychometric properties of LIWC2015](https://doi.org/10.15781/T29G6Z). Technical report.
